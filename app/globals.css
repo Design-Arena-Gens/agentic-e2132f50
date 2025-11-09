@@ -1,0 +1,107 @@
+:root {
+  color-scheme: only dark;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+  background-color: #010101;
+  color: #f5f5f5;
+  font-family: "Courier New", "Lucida Console", Monaco, monospace;
+  line-height: 1.65;
+  letter-spacing: 0.02em;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+}
+
+main {
+  width: min(900px, 94vw);
+  padding: 4rem 0 6rem;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  border-bottom: 1px dashed rgba(245, 245, 245, 0.4);
+  transition: border-color 160ms ease, color 160ms ease;
+}
+
+a:hover {
+  color: #ffffff;
+  border-color: #ffffff;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  margin: 3rem 0 1.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-weight: 400;
+}
+
+h1 {
+  font-size: clamp(2.8rem, 4vw, 3.6rem);
+  margin-top: 0;
+}
+
+h2 {
+  font-size: clamp(1.8rem, 3vw, 2.2rem);
+}
+
+p {
+  margin: 1.5rem 0;
+  font-size: clamp(1.05rem, 2.5vw, 1.18rem);
+}
+
+ul {
+  margin: 1.5rem 0 1.5rem 1.5rem;
+  padding: 0;
+}
+
+li {
+  margin-bottom: 1rem;
+}
+
+.page-header {
+  border-bottom: 1px solid rgba(245, 245, 245, 0.18);
+  padding-bottom: 2rem;
+}
+
+.page-header p {
+  max-width: 60ch;
+}
+
+.section-divider {
+  margin: 4rem 0;
+  border: none;
+  border-top: 1px dashed rgba(245, 245, 245, 0.2);
+}
+
+blockquote {
+  margin: 2.5rem 0;
+  padding: 1.5rem 2rem;
+  background: rgba(255, 255, 255, 0.03);
+  border-left: 3px solid rgba(255, 255, 255, 0.35);
+  font-style: italic;
+}
+
+.footnotes {
+  font-size: 0.95rem;
+  opacity: 0.8;
+  border-top: 1px solid rgba(245, 245, 245, 0.18);
+  padding-top: 2rem;
+  margin-top: 4rem;
+}
